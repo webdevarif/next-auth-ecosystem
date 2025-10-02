@@ -1,0 +1,74 @@
+{
+  "name": "@webdevarif/auth",
+  "version": "1.0.1",
+  "description": "A comprehensive authentication package for Next.js applications with customizable forms, pages, and middleware",
+  "main": "dist/index.js",
+  "module": "dist/index.mjs",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "clean": "rm -rf dist",
+    "prepublishOnly": "pnpm build"
+  },
+  "keywords": [
+    "nextjs",
+    "authentication",
+    "next-auth",
+    "auth",
+    "login",
+    "register",
+    "middleware",
+    "typescript"
+  ],
+  "author": "WebDevArif",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "next": ">=14.0.0",
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0",
+    "next-auth": ">=4.24.0",
+    "@auth/prisma-adapter": ">=1.0.0",
+    "prisma": ">=5.0.0"
+  },
+  "dependencies": {
+    "next-auth": "^4.24.11",
+    "@auth/prisma-adapter": "^1.0.12",
+    "zod": "^3.22.0",
+    "react-hook-form": "^7.48.0",
+    "@hookform/resolvers": "^3.3.0",
+    "bcryptjs": "^2.4.3",
+    "sonner": "^1.2.0",
+    "lucide-react": "^0.294.0",
+    "next-intl": "^3.0.0",
+    "@radix-ui/react-slot": "^1.0.2",
+    "@radix-ui/react-label": "^2.0.2",
+    "@radix-ui/react-radio-group": "^1.1.3",
+    "class-variance-authority": "^0.7.0",
+    "clsx": "^2.0.0",
+    "tailwind-merge": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@types/bcryptjs": "^2.4.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0",
+    "tsup": "^8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/webdevarif/auth-ecosystem.git"
+  },
+  "bugs": {
+    "url": "https://github.com/webdevarif/auth-ecosystem/issues"
+  },
+  "homepage": "https://github.com/webdevarif/auth-ecosystem#readme"
+}
