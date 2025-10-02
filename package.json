@@ -1,6 +1,6 @@
 {
   "name": "@webdevarif/auth",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "A comprehensive authentication package for Next.js applications with customizable forms, pages, and middleware",
   "main": "dist/index.js",
   "module": "dist/index.mjs",
